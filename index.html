@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ichipapa のアプリ</title>
-<meta name="description" content="Ichipapa が個人で作っている iPhone アプリ。パズル、対戦ゲーム、イベントで使える投票・クイズ、格闘技の練習相手さがしなど。App Store から無料でダウンロードできます。">
+<meta name="description" content="Ichipapa が個人で作っている iPhone アプリ。パズルや相撲などのゲーム、イベントで使える投票・クイズ、友だちとのダイエット勝負、格闘技の練習相手さがしなど。App Store から無料でダウンロードできます。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ichipapa.github.io/">
 <meta property="og:title" content="Ichipapa のアプリ">
@@ -63,6 +63,11 @@
     margin-top: 10px; font-size: 13px; }
   .sub a { color: var(--sub); text-decoration: none; }
   .sub a:hover { text-decoration: underline; }
+  .jump { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: -8px 0 8px; }
+  .jump a { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--text);
+    background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+  .jump span { font-size: 12px; color: var(--sub); font-weight: 500; }
+  .group { font-size: 15px; color: var(--sub); margin: 28px 4px 10px; letter-spacing: .08em; scroll-margin-top: 16px; }
   footer { text-align: center; color: var(--sub); font-size: 13px; margin-top: 32px; }
   footer a { color: inherit; }
 </style>
@@ -78,25 +83,16 @@
     <p class="handle">@ichipapa_dev</p>
     <p class="lead">個人で iPhone アプリを作っています</p>
     <a class="follow" href="https://x.com/ichipapa_dev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z"/></svg>X でフォロー</a>
-    <p class="count">公開中のアプリ 6本 ・ 無料でダウンロード</p>
+    <p class="count">公開中のアプリ 9本 ・ 無料でダウンロード</p>
   </header>
 
-  <section class="app" id="kasanetekissa">
-    <div class="top">
-      <img src="images/kasanetekissa.png" alt="かさねて純喫茶のアイコン" width="72" height="72">
-      <div>
-        <p class="tag">パズル ・ マージ</p>
-        <h2>かさねて純喫茶</h2>
-      </div>
-    </div>
-    <p class="desc">同じ品を重ねて、コーヒー豆からドリップコーヒーへ。お客さんの注文にこたえて、路地裏の小さな喫茶店を町いちばんの名店へ育てるパズル。</p>
-    <span class="soon">近日公開</span>
-    <div class="sub">
-      <a href="https://ichipapa.github.io/kasanetekissa-privacy/">プライバシーポリシー</a>
-      <a href="https://ichipapa.github.io/kasanetekissa-privacy/support.html">サポート</a>
-    </div>
-  </section>
+  <nav class="jump">
+    <a href="#kakutogi">格闘技<span>1</span></a>
+    <a href="#games">ゲーム<span>5</span></a>
+    <a href="#minna">みんなで使う<span>3</span></a>
+  </nav>
 
+  <h3 class="group" id="kakutogi">格闘技</h3>
   <section class="app" id="spar">
     <div class="top">
       <img src="images/spar.jpg" alt="SPARのアイコン" width="72" height="72">
@@ -113,6 +109,37 @@
     </div>
   </section>
 
+  <h3 class="group" id="games">ゲーム</h3>
+  <section class="app" id="sumogrow">
+    <div class="top">
+      <img src="images/sumogrow.jpg" alt="ぶつかり力士のアイコン" width="72" height="72">
+      <div>
+        <p class="tag">アクション ・ 相撲</p>
+        <h2>ぶつかり力士</h2>
+      </div>
+    </div>
+    <p class="desc">指でドラッグして、ぶつかって、吸収して、でっかくなれ。ちょっとおバカな相撲ゲーム。</p>
+    <a class="get" href="https://apps.apple.com/jp/app/id6834923241"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#apple"/></svg>App Store で入手</a>
+    <div class="sub">
+      <a href="https://ichipapa.github.io/sumogrow-privacy/">プライバシーポリシー</a>
+      <a href="https://ichipapa.github.io/sumogrow-privacy/support.html">サポート</a>
+    </div>
+  </section>
+  <section class="app" id="kasanetekissa">
+    <div class="top">
+      <img src="images/kasanetekissa.png" alt="かさねて純喫茶のアイコン" width="72" height="72">
+      <div>
+        <p class="tag">パズル ・ マージ</p>
+        <h2>かさねて純喫茶</h2>
+      </div>
+    </div>
+    <p class="desc">同じ品を重ねて、コーヒー豆からドリップコーヒーへ。お客さんの注文にこたえて、路地裏の小さな喫茶店を町いちばんの名店へ育てるパズル。</p>
+    <a class="get" href="https://apps.apple.com/jp/app/id6835232431"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#apple"/></svg>App Store で入手</a>
+    <div class="sub">
+      <a href="https://ichipapa.github.io/kasanetekissa-privacy/">プライバシーポリシー</a>
+      <a href="https://ichipapa.github.io/kasanetekissa-privacy/support.html">サポート</a>
+    </div>
+  </section>
   <section class="app" id="zukanpuzzle">
     <div class="top">
       <img src="images/zukanpuzzle.png" alt="ジグソー図鑑 日本めぐりのアイコン" width="72" height="72">
@@ -128,7 +155,6 @@
       <a href="https://ichipapa.github.io/zukanpuzzle-privacy/support.html">サポート</a>
     </div>
   </section>
-
   <section class="app" id="kingduel">
     <div class="top">
       <img src="images/kingduel.png" alt="王取り合戦のアイコン" width="72" height="72">
@@ -144,7 +170,6 @@
       <a href="https://ichipapa.github.io/kingduel-privacy/support.html">サポート</a>
     </div>
   </section>
-
   <section class="app" id="gravitypuzzle">
     <div class="top">
       <img src="images/gravitypuzzle.png" alt="グラビティパズルのアイコン" width="72" height="72">
@@ -161,6 +186,22 @@
     </div>
   </section>
 
+  <h3 class="group" id="minna">みんなで使う</h3>
+  <section class="app" id="deburace">
+    <div class="top">
+      <img src="images/deburace.jpg" alt="デブレースのアイコン" width="72" height="72">
+      <div>
+        <p class="tag">健康 ・ 友だちと勝負</p>
+        <h2>デブレース</h2>
+      </div>
+    </div>
+    <p class="desc">体重計の写真を撮るだけで参加できる、友だちとのダイエット勝負。減った「割合」で競うから体重が違っても公平。最下位には罰ゲームが待っています。</p>
+    <a class="get" href="https://apps.apple.com/jp/app/id6827968154"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#apple"/></svg>App Store で入手</a>
+    <div class="sub">
+      <a href="https://ichipapa.github.io/deburace-privacy/">プライバシーポリシー</a>
+      <a href="https://ichipapa.github.io/deburace-privacy/support.html">サポート</a>
+    </div>
+  </section>
   <section class="app" id="derby">
     <div class="top">
       <img src="images/derby.jpg" alt="アンケートダービーのアイコン" width="72" height="72">
@@ -177,7 +218,6 @@
       <a href="https://ichipapa.github.io/enquete-derby-site/support.html">サポート</a>
     </div>
   </section>
-
   <section class="app" id="ippyo">
     <div class="top">
       <img src="images/ippyo.jpg" alt="いっぴょうのアイコン" width="72" height="72">
